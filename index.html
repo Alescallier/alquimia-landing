@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Alquimia Productos de Limpieza— Distribución mayorista y minorista de productos de limpieza en Argentina." />
+  <meta name="author" content="Alquimia S.R.L." />
+  <meta name="theme-color" content="#F5F7FA" />
+  <title>Alquimia | Distribución de Productos de Limpieza</title>
+  <link rel="icon" type="image/png" href="assets/alquimiaicono.png">
+  <link rel="stylesheet" href="style.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="site-body">
+
+  <!-- ═══════════════════════════════════════════════
+       FLOATING WHATSAPP BUTTON
+  ═══════════════════════════════════════════════ -->
+  <a
+    class="whatsapp-float"
+    href="https://wa.me/5493765051222?text=Hola%20Alquimia%2C%20quiero%20consultar%20sobre%20sus%20productos"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contactar por WhatsApp"
+  >
+    <svg class="whatsapp-float__icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+    <span class="whatsapp-float__label">WhatsApp</span>
+  </a>
+
+  <!-- ═══════════════════════════════════════════════
+       HEADER / NAVBAR
+  ═══════════════════════════════════════════════ -->
+  <header class="site-header" id="site-header" role="banner">
+    <nav class="navbar" id="navbar" aria-label="Navegación principal">
+      <div class="navbar__container">
+
+        <!-- Logo -->
+        <a class="navbar__logo" href="#inicio" aria-label="Alquimia — Ir al inicio">
+
+          <img
+            class="navbar__logo-image"
+            src="assets/alquimialogoblanco.png"
+            alt="Logo Alquimia">
+
+          <!--<div class="navbar__logo-content">
+            <span class="navbar__logo-text">Alquimia</span>
+            <span class="navbar__logo-tagline">Productos de Limpieza</span>
+          </div>-->
+        </a>
+
+        <!-- Toggle mobile -->
+        <input class="navbar__toggle-checkbox" id="navbar-toggle" type="checkbox" aria-hidden="true" />
+        <label class="navbar__toggle-label" for="navbar-toggle" aria-label="Abrir menú de navegación">
+          <span class="navbar__toggle-bar"></span>
+          <span class="navbar__toggle-bar"></span>
+          <span class="navbar__toggle-bar"></span>
+        </label>
+
+        <!-- Links -->
+        <ul class="navbar__menu" role="list">
+          <li class="navbar__item">
+            <a class="navbar__link" href="#inicio">Inicio</a>
+          </li>
+          <li class="navbar__item">
+            <a class="navbar__link navbar__link--contacto" href="#contacto">Contacto</a>
+          </li>
+          <li class="navbar__item">
+            <a class="navbar__link" href="#sucursales">Sucursales</a>
+          </li>
+          <li class="navbar__item">
+            <a class="navbar__link" href="#servicios">Servicios</a>
+          </li>
+        </ul>
+
+      </div>
+    </nav>
+  </header>
+
+  <main class="site-main" id="site-main">
+
+    <!-- ═══════════════════════════════════════════════
+         1. HERO
+    ═══════════════════════════════════════════════ -->
+    <section class="section section--hero hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero__bg-image" aria-hidden="true"></div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <div class="hero__container container">
+        <div class="hero__content">
+          <!-- <p class="hero__eyebrow">Distribución Argentina</p> -->
+          <h1 class="hero__title" id="hero-title">
+            Limpieza profesional<br />
+            <span class="hero__title-highlight">para cada necesidad</span>
+          </h1>
+          <p class="hero__subtitle">
+            Mayoristas, minoristas y empresas confían en Alquimia Productos de Limpieza para abastecer sus espacios
+            con los mejores productos del mercado argentino.
+          </p>
+          <div class="hero__cta-group">
+            <a class="btn btn--whatsapp" href="https://wa.me/5493765051222?text=Hola%20Alquimia%2C%20quiero%20consultar%20sobre%20sus%20productos" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              Escribinos ahora
+            </a>
+            <a class="btn btn--secondary" href="#sucursales">Sucursales</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         2. CONTACTO
+    ═══════════════════════════════════════════════ -->
+    <section class="section section--contacto contacto" id="contacto" aria-labelledby="contacto-title">
+      <div class="container">
+        <div class="contacto__layout">
+
+          <!-- Info lateral -->
+          <div class="contacto__info">
+            <div class="section__header">
+              <!-- <span class="section__label">Hablanos</span> -->
+              <h2 class="section__title" id="contacto-title">Solicitá una cotización</h2>
+            </div>
+            <ul class="contacto__datos" role="list">
+              <li class="contacto__dato">
+                <span class="contacto__dato-label">WhatsApp comercial</span>
+                <a class="contacto__dato-valor contacto__dato-valor--wa" href="https://wa.me/5493765051222" target="_blank" rel="noopener noreferrer">+54 9 3765 05-1222</a>
+              </li>
+              <li class="contacto__dato">
+                <span class="contacto__dato-label">Email corporativo</span>
+                <a class="contacto__dato-valor" href="mailto:info@alquimiaproductosdelimpieza.com">info@alquimiaproductosdelimpieza.com</a>
+              </li>
+
+              <li class="contacto__dato">
+                  <span class="contacto__dato-label">Instagram</span>
+                  <a
+                    class="contacto__dato-valor contacto__dato-valor--social"
+                    href="https://instagram.com/alquimiaproductos"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    <!-- Icono Instagram -->
+                    <svg class="contacto__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                      <circle cx="12" cy="12" r="4"></circle>
+                      <circle cx="18" cy="6" r="1"></circle>
+                    </svg>
+
+                    @alquimiaproductos
+                  </a>
+              </li>
+
+                <li class="contacto__dato">
+                  <span class="contacto__dato-label">Facebook</span>
+                  <a
+                    class="contacto__dato-valor contacto__dato-valor--social"
+                    href="https://facebook.com/alquimiaproductosdelimpieza"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    <!-- Icono Facebook -->
+                    <svg class="contacto__icon" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M13 22V12h3l1-4h-4V6c0-1.2.3-2 2-2h2V0h-3c-3.4 0-5 2-5 5v3H6v4h3v10z"/>
+                    </svg>
+
+                    Alquimia Productos de Limpieza
+                  </a>
+                </li>
+
+              <li class="contacto__dato">
+                <span class="contacto__dato-label">Horario de atención</span>
+                <span class="contacto__dato-valor">Lun a Vie, 8:00 – 20:00 hs</span>
+                <span class="contacto__dato-valor">Sábados: 08:00 hs a 18:00 hs</span>
+              </li>
+            </ul>
+            <a class="btn btn--whatsapp btn--whatsapp-lg" href="https://wa.me/5493765051222?text=Hola%20Alquimia%2C%20quiero%20consultar%20sobre%20sus%20productos" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              Escribinos ahora
+            </a>
+          </div> <!-- /contacto__info -->
+
+          <div class="contacto__novedades">
+
+            <h3 class="contacto__novedades-title">Novedades y Promociones</h3>
+
+            <div class="promo-card">
+              <span class="promo-card__badge">Sorteo</span>
+              <h4>Sorteo Piscina Completa</h4>
+              <p>
+                Participá por una piscina con instalación incluida y mantenimiento
+                gratuito durante un año.
+              </p>
+              <a class="btn-card" href="https://wa.me/5493765051222?text=Hola%20Alquimia,%20quiero%20informaci%C3%B3n%20sobre%20el%20sorteo%20de%20la%20piscina%20con%20instalaci%C3%B3n%20y%20mantenimiento%20gratis." target="_blank">
+                Participar
+              </a>
+            </div>
+
+            <div class="promo-card">
+              <span class="promo-card__badge">Promo Hogar</span>
+              <h4>Kit Limpieza Hogar</h4>
+              <p>
+                Combo especial de 5 litros de lavandina + 5 litros de desodorante de piso + 5 litros de detergente.
+              </p>
+              <a class="btn-card" href="https://wa.me/5493765051222?text=Hola%20Alquimia,%20quiero%20informaci%C3%B3n%20sobre%20la%20Promo%20Hogar%20de%20detergente%20y%20productos%20de%20limpieza." target="_blank">
+                Consultar
+              </a>
+            </div>
+
+            <div class="promo-card">
+              <span class="promo-card__badge">Empresas</span>
+              <h4>Descuento por Volumen</h4>
+              <p>
+                Consulta por tu compra mayorista y accede a beneficios exclusivos.
+              </p>
+              <a class="btn-card" href="https://wa.me/5493765051222?text=Hola%20Alquimia,%20quiero%20informaci%C3%B3n%20sobre%20las%20promociones%20para%20empresas." target="_blank">
+                Solicitar info
+              </a>
+            </div>
+
+          </div>
+
+        </div> <!-- /contacto__layout -->
+      </div> <!-- /container -->
+    </section>
+
+    <!-- ═══════════════════════════════════════════════ 
+         3. SUCURSALES
+    ═══════════════════════════════════════════════ -->
+    <section class="section section--sucursales sucursales" id="sucursales" aria-labelledby="sucursales-title">
+      <div class="container">
+        <div class="section__header section__header--centered">
+          <h2 class="section__title" id="sucursales-title">Nuestras sucursales</h2>
+          <p class="section__subtitle">
+            Siete puntos de atención distribuidos en Misiones para que siempre
+            tengas Alquimia cerca.
+          </p>
+        </div>
+
+        <div class="sucursales__layout">
+
+          <ul class="sucursales__list" role="list" aria-label="Listado de sucursales">
+
+            <li class="sucursal-card" id="sucursal-01">
+              <div class="sucursal-card__header">
+                <span class="sucursal-card__numero" aria-label="Sucursal 1">01</span>
+                <h3 class="sucursal-card__nombre">Posadas Lavalle</h3>
+              </div>
+              <address class="sucursal-card__info">
+                <p class="sucursal-card__direccion"><span class="sucursal-card__label">Dirección:</span> Av. Gral. Lavalle 5810, N3300OUY Posadas, Misiones</p>
+                <p class="sucursal-card__telefono"><span class="sucursal-card__label">Tel. Fijo:</span> <a href="tel:4452134">4452134</a></p>
+                <p class="sucursal-card__whatsapp"><span class="sucursal-card__label">WhatsApp:</span> <a href="https://wa.me/3764818468" target="_blank" rel="noopener noreferrer">3764818468</a></p>
+              </address>
+                <a class="btn-card" href="https://maps.app.goo.gl/w7kjHeKWnrzDLd166" target="_blank">Ver ubicación</a>
+            </li>
+
+            <li class="sucursal-card" id="sucursal-02">
+              <div class="sucursal-card__header">
+                <span class="sucursal-card__numero" aria-label="Sucursal 2">02</span>
+                <h3 class="sucursal-card__nombre">Posadas Uruguay</h3>
+              </div>
+              <address class="sucursal-card__info">
+                <p class="sucursal-card__direccion"><span class="sucursal-card__label">Dirección:</span> República O. del Uruguay 5496 N Posadas, Misiones</p>
+                <!--<p class="sucursal-card__telefono"><span class="sucursal-card__label">Tel:</span> <a href="tel:+543764100002">(0376) 4-100002</a></p>-->
+                <p class="sucursal-card__whatsapp"><span class="sucursal-card__label">WhatsApp:</span> <a href="https://wa.me/3764822816" target="_blank" rel="noopener noreferrer">3764822816</a></p>
+              </address>
+              <a class="btn-card" href="https://maps.app.goo.gl/5Hi3uaSSnx2cT9hv7" target="_blank">Ver ubicación</a>
+            </li>
+
+            <li class="sucursal-card" id="sucursal-03">
+              <div class="sucursal-card__header">
+                <span class="sucursal-card__numero" aria-label="Sucursal 3">03</span>
+                <h3 class="sucursal-card__nombre">Posadas Centro</h3>
+              </div>
+              <address class="sucursal-card__info">
+                <p class="sucursal-card__direccion"><span class="sucursal-card__label">Dirección:</span> Esquina Av. Mitre y San Luis, Posadas, Misiones</p>
+                <!--<p class="sucursal-card__telefono"><span class="sucursal-card__label">Tel:</span> <a href="tel:+543755100003">(03755) 4-100003</a></p>-->
+                <p class="sucursal-card__whatsapp"><span class="sucursal-card__label">WhatsApp:</span> <a href="https://wa.me/3764373640" target="_blank" rel="noopener noreferrer">3764373640</a></p>
+              </address>
+              <a class="btn-card" href="https://maps.app.goo.gl/bGkQWAwr89yGG4qXA" target="_blank">Ver ubicación</a>
+            </li>
+
+            <li class="sucursal-card" id="sucursal-04">
+              <div class="sucursal-card__header">
+                <span class="sucursal-card__numero" aria-label="Sucursal 4">04</span>
+                <h3 class="sucursal-card__nombre">Garupá Ruta 12</h3>
+              </div>
+              <address class="sucursal-card__info">
+                <p class="sucursal-card__direccion"><span class="sucursal-card__label">Dirección:</span> Leonardo Fabio 5396, N3304 Garupá, Misiones</p>
+                <p class="sucursal-card__telefono"><span class="sucursal-card__label">Tel. Celular:</span> <a href="tel:03764480835">03764480835</a></p>
+                <p class="sucursal-card__whatsapp"><span class="sucursal-card__label">WhatsApp:</span> <a href="https://wa.me/3765534754" target="_blank" rel="noopener noreferrer">3765534754</a></p>
+              </address>
+              <a class="btn-card" href="https://maps.app.goo.gl/3kHdxnFuFdJvp1HT6" target="_blank">Ver ubicación</a>
+            </li>
+
+            <li class="sucursal-card" id="sucursal-05">
+              <div class="sucursal-card__header">
+                <span class="sucursal-card__numero" aria-label="Sucursal 5">05</span>
+                <h3 class="sucursal-card__nombre">Garupá Las Americas</h3>
+              </div>
+              <address class="sucursal-card__info">
+                <p class="sucursal-card__direccion"><span class="sucursal-card__label">Dirección:</span> Irigoyen, N3304 Garupá, Misiones</p>
+                <p class="sucursal-card__telefono"><span class="sucursal-card__label">Tel. Celular:</span> <a href="tel:03764480835">03764480835</a></p>
+                <p class="sucursal-card__whatsapp"><span class="sucursal-card__label">WhatsApp:</span> <a href="https://wa.me/3765534754" target="_blank" rel="noopener noreferrer">3765534754</a></p>
+              </address>
+              <a class="btn-card" href="https://maps.app.goo.gl/XTPiM2ES74t5gX89A" target="_blank">Ver ubicación</a>
+            </li>
+
+            <li class="sucursal-card" id="sucursal-06">
+              <div class="sucursal-card__header">
+                <span class="sucursal-card__numero" aria-label="Sucursal 6">06</span>
+                <h3 class="sucursal-card__nombre">Jardín América</h3>
+              </div>
+              <address class="sucursal-card__info">
+                <p class="sucursal-card__direccion"><span class="sucursal-card__label">Dirección:</span> Av. Paraná 199, N3328 Jardín América, Misiones</p>
+                <!--<p class="sucursal-card__telefono"><span class="sucursal-card__label">Tel:</span> <a href="tel:+543758100006">(03758) 4-100006</a></p>-->
+                <p class="sucursal-card__whatsapp"><span class="sucursal-card__label">WhatsApp:</span> <a href="https://wa.me/3743643743" target="_blank" rel="noopener noreferrer">3743643743</a></p>
+              </address>
+              <a class="btn-card" href="https://maps.app.goo.gl/Px8yDDMHT7h1cKtP8" target="_blank">Ver ubicación</a>
+            </li>
+
+            <!--<li class="sucursal-card" id="sucursal-07">
+              <div class="sucursal-card__header">
+                <span class="sucursal-card__numero" aria-label="Sucursal 7">07</span>
+                <h3 class="sucursal-card__nombre">Itaembé Miní</h3>
+              </div>
+              <address class="sucursal-card__info">
+                <p class="sucursal-card__direccion"><span class="sucursal-card__label">Dirección:</span> C. 147 6880, N3303 Posadas, Misiones</p>
+                <p class="sucursal-card__telefono"><span class="sucursal-card__label">Tel:</span> <a href="tel:+543752100007">(03752) 4-100007</a></p>
+                <p class="sucursal-card__whatsapp"><span class="sucursal-card__label">WhatsApp:</span> <a href="https://wa.me/5493752200007" target="_blank" rel="noopener noreferrer">+54 9 3752 200007</a></p>
+              </address>
+              <a class="btn-card" href="https://maps.app.goo.gl/zAigb1rzxv7cPnhk8" target="_blank">Ver ubicación</a>
+            </li>-->
+
+            <li class="sucursal-card" id="sucursal-08">
+              <div class="sucursal-card__header">
+                <span class="sucursal-card__numero" aria-label="Sucursal 8">08</span>
+                <h3 class="sucursal-card__nombre">Villa Cabello</h3>
+              </div>
+              <address class="sucursal-card__info">
+                <p class="sucursal-card__direccion"><span class="sucursal-card__label">Dirección:</span> Esquina Tambor de Tacuarí y Av. Eva Perón, N3300 Posadas, Misiones</p>
+                <!--<p class="sucursal-card__telefono"><span class="sucursal-card__label">Tel:</span> <a href="tel:+543743100008">(03743) 4-100008</a></p>-->
+                <p class="sucursal-card__whatsapp"><span class="sucursal-card__label">WhatsApp:</span> <a href="https://wa.me/3764826633" target="_blank" rel="noopener noreferrer">3764826633</a></p>
+              </address>
+              <a class="btn-card" href="https://maps.app.goo.gl/MYDV2QQwhsNg7gLm7" target="_blank">Ver ubicación</a>
+            </li>
+
+            <!--<li class="sucursal-card" id="sucursal-09">
+              <div class="sucursal-card__header">
+                <span class="sucursal-card__numero" aria-label="Sucursal 9">09</span>
+                <h3 class="sucursal-card__nombre">Fábrica</h3>
+              </div>
+              <address class="sucursal-card__info">
+                <p class="sucursal-card__direccion"><span class="sucursal-card__label">Dirección:</span> Juan Domingo Perón 750 Garupá, Misiones</p>
+                <p class="sucursal-card__telefono"><span class="sucursal-card__label">Tel:</span> <a href="tel:+543753100009">(03753) 4-100009</a></p>
+                <p class="sucursal-card__whatsapp"><span class="sucursal-card__label">WhatsApp:</span> <a href="https://wa.me/3765051222" target="_blank" rel="noopener noreferrer">3765051222</a></p>
+              </address>
+              <a class="btn-card" href="https://maps.app.goo.gl/C3V71xQkr2tcoK2v8" target="_blank">Ver ubicación</a>
+            </li>-->
+          </ul>
+
+          <!-- Mapa embebido -->
+          <div class="sucursales__map-placeholder">
+            <iframe
+              src="https://www.google.com/maps/d/embed?mid=1FCUQP-lwsYAtks0KYSTal2Ym8g5es5o&ehbc=2E312F&noprof=1"
+              loading="lazy"
+              allowfullscreen
+              title="Mapa de sucursales Alquimia">
+            </iframe>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         4. SERVICIOS + NOSOTROS (combinados)
+    ═══════════════════════════════════════════════ -->
+    <section class="section section--servicios-nosotros" id="servicios" aria-labelledby="servicios-title">
+      <div class="container">
+
+        <!-- Servicios -->
+        <div class="section__header section__header--centered">
+          <h2 class="section__title" id="servicios-title">Servicios</h2>
+          <p class="section__subtitle">
+            Soluciones completas de limpieza para cada escala y tipo de negocio.
+          </p>
+        </div>
+
+        <ul class="servicios__grid" role="list">
+
+          <li class="servicio-card" id="servicio-mayorista">
+
+            <div class="servicio-card__icon-wrapper" aria-hidden="true">
+  <div class="servicio-card__icon-placeholder">
+
+    <svg class="servicio-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+<path d="M10 17h4V5H2v12h3"/>
+<path d="M14 8h4l4 4v5h-2"/>
+<circle cx="7.5" cy="17.5" r="2.5"/>
+<circle cx="17.5" cy="17.5" r="2.5"/>
+</svg>
+
+  </div>
+</div>
+            
+            <h3 class="servicio-card__title">Distribución Mayorista</h3>
+            <p class="servicio-card__text">
+              Abastecemos a revendedores, supermercados y distribuidoras con grandes volúmenes
+              de productos. Precios especiales, crédito a convenir y logística coordinada.
+            </p>
+            <ul class="servicio-card__features" role="list">
+              <li>Pedidos mínimos accesibles</li>
+              <li>Entrega en depósito o local</li>
+              <li>Financiación a plazos</li>
+            </ul>
+          </li>
+
+          <li class="servicio-card" id="servicio-minorista">
+
+            <div class="servicio-card__icon-wrapper" aria-hidden="true">
+  <div class="servicio-card__icon-placeholder">
+
+    <svg class="servicio-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+<path d="M6 8h12l-1 12H7L6 8z"/>
+<path d="M9 8a3 3 0 0 1 6 0"/>
+</svg>
+
+  </div>
+</div>
+
+            <h3 class="servicio-card__title">Venta Minorista</h3>
+            <p class="servicio-card__text">
+              Amplio surtido de marcas líderes en nuestras sucursales, con atención
+              personalizada y asesoramiento en cada compra.
+            </p>
+            <ul class="servicio-card__features" role="list">
+              <li>Más de 200 productos disponibles</li>
+              <li>Atención al público en sucursal</li>
+              <li>Medios de pago variados</li>
+            </ul>
+          </li>
+
+          <li class="servicio-card" id="servicio-empresarial">
+
+            <div class="servicio-card__icon-wrapper" aria-hidden="true">
+  <div class="servicio-card__icon-placeholder">
+
+    <svg class="servicio-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+<path d="M21 8l-9-5-9 5"/>
+<path d="M21 8v8l-9 5-9-5V8"/>
+<path d="M12 13V3"/>
+</svg>
+
+  </div>
+</div>
+
+            <h3 class="servicio-card__title">Abastecimiento Empresarial</h3>
+            <p class="servicio-card__text">
+              Planes de aprovisionamiento continuos para empresas y comercios. Contratos
+              de suministro periódico y gestión de inventario centralizada.
+            </p>
+            <ul class="servicio-card__features" role="list">
+              <li>Contratos mensuales y anuales</li>
+              <li>Gestor de cuenta asignado</li>
+              <li>Reportes de consumo</li>
+            </ul>
+          </li>
+
+          <li class="servicio-card" id="servicio-institucional">
+
+            <div class="servicio-card__icon-wrapper" aria-hidden="true">
+  <div class="servicio-card__icon-placeholder">
+
+    <svg class="servicio-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+<rect x="4" y="2" width="16" height="20" rx="2"/>
+<path d="M9 6h1"/>
+<path d="M14 6h1"/>
+<path d="M9 10h1"/>
+<path d="M14 10h1"/>
+<path d="M9 14h1"/>
+<path d="M14 14h1"/>
+<path d="M11 22v-4h2v4"/>
+</svg>
+
+  </div>
+</div>
+
+            <h3 class="servicio-card__title">Limpieza Institucional</h3>
+            <p class="servicio-card__text">
+              Proveemos a hospitales, escuelas y municipios con productos homologados.
+              Cumplimos requisitos de licitación pública y contratación directa.
+            </p>
+            <ul class="servicio-card__features" role="list">
+              <li>Productos certificados y habilitados</li>
+              <li>Licitaciones y convenios marco</li>
+              <li>Documentación técnica incluida</li>
+            </ul>
+          </li>
+
+        </ul>
+
+        <!-- Nosotros — compacto -->
+        <div class="nosotros-compact" id="nosotros">
+          
+          <div class="nosotros-compact__image-wrapper">
+              <img
+              src="assets/alquimia-corporativa.webp"
+              alt="Equipo y operaciones de Alquimia"
+              class="about__image"
+              >
+            </div>
+
+          <div class="nosotros-compact__content">
+            <!-- <span class="section__label">Quiénes somos</span> -->
+            <h2 class="section__title" id="about-title">+20 años transformando espacios</h2>
+            <p class="about__text about__text--lead">
+              Alquimia Productos de Limpieza SAS es una empresa con más de 20 años de trayectoria,
+              especializada en la fabricación, distribución y comercialización de productos de limpieza
+              para hogares, comercios, empresas e instituciones.
+              Contamos con una línea propia de soluciones de limpieza desarrolladas bajo altos
+              estándares de calidad, acompañadas por una estructura comercial y operativa orientada a
+              brindar abastecimiento constante, eficiencia y atención personalizada.
+              A lo largo de los años, nos consolidamos como una empresa referente en el rubro,
+              destacándonos por nuestro compromiso, experiencia y capacidad de adaptarnos a las
+              necesidades de cada cliente.
+            </p>
+            <p class="about__text">
+              Más de 40 profesionales, 8 sucursales,  +13.000 y fábrica propia en Garupá, Misiones.
+              Clientes activos nos posicionan como referentes del Noreste Argentino en fabricacion y distribución 
+              de productos de limpieza.
+            </p>
+            <ul class="about__stats" role="list" aria-label="Datos destacados de la empresa">
+              <li class="about__stat">
+                <span class="about__stat-number">+20</span>
+                <span class="about__stat-label">Años</span>
+              </li>
+              <li class="about__stat">
+                <span class="about__stat-number">+40</span>
+                <span class="about__stat-label">Profesionales</span>
+              </li>
+              <li class="about__stat">
+                <span class="about__stat-number">8</span>
+                <span class="about__stat-label">Sucursales</span>
+              </li>
+              <li class="about__stat">
+                <span class="about__stat-number">+13.000</span>
+                <span class="about__stat-label">Clientes</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════════ -->
+  <footer class="site-footer" id="site-footer" role="contentinfo">
+    <div class="footer__container container">
+
+      <div class="footer__col footer__col--brand">
+
+        <a class="footer__logo" href="#inicio" aria-label="Alquimia — Volver al inicio">
+          <!--<span class="footer__logo-text">Alquimia</span>-->
+            <img class="footer__logo-image" src="assets/alquimialogoblanco.png" alt="">
+
+            <div class="navbar__logo-content">
+              <span class="navbar__logo-text">Alquimia</span>
+              <span class="navbar__logo-tagline"></span>
+            </div>
+        </a>
+
+        <p class="footer__tagline">
+          Distribución mayorista y minorista de productos de limpieza en el Noreste Argentino.
+        </p>
+        <ul class="footer__social" role="list" aria-label="Redes sociales de Alquimia">
+          <li class="footer__social-item">
+            <a class="footer__social-link" href="https://www.instagram.com/alquimiaproductos" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Alquimia">Instagram</a>
+          </li>
+          <li class="footer__social-item">
+            <a class="footer__social-link" href="https://www.facebook.com/alquimiaproductosdelimpieza" target="_blank" rel="noopener noreferrer" aria-label="Facebook de Alquimia">Facebook</a>
+          </li>
+          <!--<li class="footer__social-item">
+            <a class="footer__social-link" href="https://www.linkedin.com/company/alquimia-limpieza" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Alquimia">LinkedIn</a>
+          </li>-->
+          <li class="footer__social-item">
+            <a class="footer__social-link footer__social-link--wa" href="https://wa.me/5493765051222" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp de Alquimia">WhatsApp</a>
+          </li>
+        </ul>
+      </div>
+
+      <nav class="footer__col footer__col--nav" aria-label="Navegación del pie de página">
+        <h3 class="footer__col-title">Navegación</h3>
+        <ul class="footer__nav-list" role="list">
+          <li><a class="footer__nav-link" href="#inicio">Inicio</a></li>
+          <li><a class="footer__nav-link" href="#contacto">Contacto</a></li>
+          <li><a class="footer__nav-link" href="#sucursales">Sucursales</a></li>
+          <li><a class="footer__nav-link" href="#servicios">Servicios</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__col footer__col--servicios">
+        <h3 class="footer__col-title">Servicios</h3>
+        <ul class="footer__nav-list" role="list">
+          <li><a class="footer__nav-link" href="#servicio-mayorista">Distribución Mayorista</a></li>
+          <li><a class="footer__nav-link" href="#servicio-minorista">Venta Minorista</a></li>
+          <li><a class="footer__nav-link" href="#servicio-empresarial">Abastecimiento Empresarial</a></li>
+          <li><a class="footer__nav-link" href="#servicio-institucional">Limpieza Institucional</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col footer__col--contacto">
+        <h3 class="footer__col-title">Contacto</h3>
+        <address class="footer__address">
+          <p class="footer__contact-item">
+            <span class="footer__contact-label">WhatsApp:</span>
+            <a class="footer__contact-link" href="https://wa.me/5493765051222" target="_blank" rel="noopener noreferrer">+54 9 3765 05-1222</a>
+          </p>
+          <p class="footer__contact-item">
+            <span class="footer__contact-label">Email:</span>
+            <a class="footer__contact-link" href="mailto:info@alquimiaproductosdelimpieza.com">info@alquimiaproductosdelimpieza.com</a>
+          </p>
+          <p class="footer__contact-item">
+            <span class="footer__contact-label">Central:</span>
+            <a class="footer__contact-link" href="tel:+5493765051222">+54 9 3765 05-1222</a>
+          </p>
+          <p class="footer__contact-item">
+            <span class="footer__contact-label">Horario:</span> Lun–Vie 8:00–20:00 hs 
+            <span class="footer__contact-label"></span> Sábados: 08:00 hs a 18:00 hs
+          </p>
+        </address>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container">
+
+        <div class="footer__bottom-inner">
+          <p class="footer__copyright">
+            &copy; 2026 Alquimia Productos de Limpieza S.A.S. Todos los derechos reservados.
+          </p>
+
+          <ul class="footer__legal-links" role="list">
+            <li><a class="footer__legal-link" href="#politica-privacidad" id="politica-privacidad">Política de Privacidad</a></li>
+            <li><a class="footer__legal-link" href="#terminos-condiciones">Términos y Condiciones</a></li>
+          </ul>
+        </div>
+
+        <p class="footer__developer">
+          Sitio web diseñado y desarrollado por
+          <a
+            href="https://portfolio-web-eixt.onrender.com/"
+            target="_blank"
+            rel="noopener noreferrer">
+            Alejandro Escallier
+          </a>
+        </p>
+
+      </div>
+    </div>
+    
+  </footer>
+
+  <script>
+    (function () {
+      var checkbox = document.getElementById('navbar-toggle');
+      var menu     = document.querySelector('.navbar__menu');
+
+      if (!checkbox || !menu) return;
+
+      menu.addEventListener('click', function (e) {
+        var link = e.target.closest('a[href^="#"]');
+        if (!link) return;
+
+        checkbox.checked = false;
+        e.preventDefault();
+
+        var targetId = link.getAttribute('href').slice(1);
+        var target   = document.getElementById(targetId);
+        if (!target) return;
+
+        var navbarH = document.getElementById('site-header').offsetHeight;
+        var top     = target.getBoundingClientRect().top + window.pageYOffset - navbarH;
+
+        window.scrollTo({ top: top, behavior: 'smooth' });
+      });
+    })();
+  </script>
+
+</body>
+</html>
