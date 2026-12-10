@@ -646,11 +646,11 @@ address { font-style: normal; }
   background-image:
     linear-gradient(
       to top left,
-      rgba(162, 189, 49, 0.90) 0%,
-      rgba(190, 210, 90, 0.55) 35%,
-      rgba(217, 222, 231, 0.15) 100%
+      rgba(80, 80, 80, 0.55) 0%,
+      rgba(150, 150, 150, 0.30) 45%,
+      rgba(240, 240, 240, 0.06) 100%
     ),
-    url("/assets/hero-background.png");
+    url("/assets/169.jpg");
 
   background-size: cover;
   background-position: center;
@@ -1664,6 +1664,12 @@ stroke-linejoin: round;
   .navbar__menu { width: 100%; max-width: 100%; }
 
   /* Hero */
+
+  .hero {
+    background-image: url("/assets/45.jpg");
+    background-position: center;
+  }
+
   .hero__content {
     padding-top: var(--space-20);
     padding-bottom: var(--space-16);
